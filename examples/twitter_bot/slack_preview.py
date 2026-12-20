@@ -179,6 +179,7 @@ def main() -> None:
                 break
 
         if not tweet:
+            # ruff: noqa: E501
             # Fallback: extract from response text
             raw = r.get("content", "").strip()
             # Strip quotes if the model wrapped it
